@@ -1,0 +1,60 @@
+<svg width="1600" height="720" viewBox="0 0 1600 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7d6b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff9a8a" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#29c1cb" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1da6b8" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6a7fbe" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8ba0e6" stop-opacity="0.8"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#1f2a44" fill-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- flowing blobby shapes -->
+  <g filter="url(#soft)">
+    <path d="M150 320 C 260 140 520 140 720 260 C 900 360 1080 340 1240 260 C 1400 180 1520 220 1540 320 C 1560 420 1440 520 1240 560 C 1040 600 860 520 700 500 C 520 480 360 520 240 480 C 120 440 40 420 150 320 Z" fill="url(#teal)"/>
+  </g>
+  <g filter="url(#blur)" opacity="0.9">
+    <path d="M260 420 C 360 260 640 240 820 320 C 980 392 1060 560 900 600 C 760 634 600 560 420 560 C 300 560 190 540 260 420 Z" fill="url(#indigo)"/>
+  </g>
+  <g filter="url(#blur)" opacity="0.9">
+    <path d="M280 240 C 460 160 640 220 760 320 C 880 420 1080 440 1200 380 C 1320 320 1300 520 1120 560 C 960 594 860 520 740 480 C 560 420 420 500 300 420 C 180 340 140 300 280 240 Z" fill="url(#coral)"/>
+  </g>
+
+  <!-- dashed orbits -->
+  <g stroke="#1f2a44" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 8" fill="none">
+    <path d="M140 380 C 340 360 520 520 760 420 C 980 330 1180 460 1420 420"/>
+    <path d="M220 460 C 420 500 620 440 800 520 C 980 600 1200 560 1420 520"/>
+    <path d="M300 300 C 520 300 700 420 920 380 C 1140 340 1300 380 1460 360"/>
+  </g>
+
+  <!-- orbit nodes -->
+  <g fill="#1f2a44" fill-opacity="0.55">
+    <circle cx="300" cy="300" r="5"/>
+    <circle cx="520" cy="520" r="5"/>
+    <circle cx="760" cy="420" r="5"/>
+    <circle cx="1120" cy="380" r="5"/>
+    <circle cx="1420" cy="420" r="5"/>
+  </g>
+
+  <!-- light vignette top-left -->
+  <radialGradient id="vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) rotate(45) scale(600 400)">
+    <stop stop-color="#ffd9c7" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#ffd9c7" stop-opacity="0"/>
+  </radialGradient>
+  <rect x="0" y="0" width="1600" height="720" fill="url(#vignette)"/>
+</svg>
+
